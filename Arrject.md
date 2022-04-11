@@ -23,5 +23,5 @@ Additionally, you will also get,
 
 `map(callable $callback)`: map data by callback
 
-`getArrayableItems(mixed $items)`: get array for other convertibles (JsonSerializable, Traversable, ...)
+`getArrayableItems(mixed $items)`: get array from other convertibles (JsonSerializable, Traversable, ...)
 
